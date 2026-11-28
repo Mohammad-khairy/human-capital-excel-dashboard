@@ -17,6 +17,13 @@ A workforce analytics dashboard built in Excel for RWAFED, turning a raw HR rost
 - **52** average employee age
 - **82 employees** across 13 distinct roles
 
+## At a glance
+
+<div align="center">
+  <img src="insights.svg" alt="Headline metrics and chart" width="100%"/>
+</div>
+
+
 ## The dashboard, page by page
 
 ### 1. Compensation & Experience — who earns what, and how seasoned they are
