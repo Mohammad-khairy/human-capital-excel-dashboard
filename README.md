@@ -23,6 +23,13 @@ A workforce analytics dashboard built in Excel for RWAFED, turning a raw HR rost
   <img src="insights.svg" alt="Headline metrics and chart" width="100%"/>
 </div>
 
+## The dashboard in motion
+
+<div align="center">
+  <img src="demo.gif" alt="Animated dashboard walkthrough" width="100%"/>
+</div>
+
+*An animated pass through every page - each one is broken down in detail below.*
 
 ## The dashboard, page by page
 
