@@ -2,8 +2,10 @@
 
 ![Human Capital Analytics header](header.svg)
 
-![Excel](https://img.shields.io/badge/Excel-7a1030?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![PivotTables](https://img.shields.io/badge/PivotTables-e8c39a?style=for-the-badge)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-7a1030?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power%20Query-e8c39a?style=for-the-badge)
+![Pivot Table](https://img.shields.io/badge/Pivot%20Table-f2e2cd?style=for-the-badge)
+![DAX](https://img.shields.io/badge/DAX-3d0817?style=for-the-badge)
 ![Slicers](https://img.shields.io/badge/Interactive%20Slicers-f2e2cd?style=for-the-badge)
 ![HR%20Analytics](https://img.shields.io/badge/HR%20Analytics-3d0817?style=for-the-badge)
 
@@ -60,7 +62,7 @@ Education and location slicers let an HR manager isolate any segment instantly.
 
 ## How it was built
 
-- **Excel** end to end: data cleaning and modeling with PivotTables, KPI cards, and interactive slicers (job, year, education, location) wired across both pages
+- **Microsoft Excel** end to end: data cleaning and shaping in **Power Query**, **DAX** measures, **Pivot Table** modeling, KPI cards, and interactive slicers (job, year, education, location) wired across both pages
 - Custom maroon-and-cream visual identity matched to the RWAFED brand
 - Bilingual (Arabic/English) labels for the client's team
 
